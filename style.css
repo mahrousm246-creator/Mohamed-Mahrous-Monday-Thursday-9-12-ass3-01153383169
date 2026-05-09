@@ -1,0 +1,209 @@
+body{
+  margin: 0;
+}
+.home{
+  height: 100vh;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url(cover\ photo.jpg)
+}
+.home .FB{
+  text-align: center;
+  margin-top: 10%;
+  color: white;
+}
+.home .FB h2{
+  font-size: 50px;
+  margin: 10px;
+
+}
+.home .FB p{
+  font-size: 20px;
+  width: 60%;
+  margin: 20px auto;
+}
+.home .FB button{
+  background-color: transparent;
+  border: 5px solid white;
+  border-radius: 2px ;
+  padding: 5px;
+  margin-top: 20px;
+}
+.home .FB .special {
+  background-color: burlywood;
+  border: 5px solid burlywood;
+  border-radius: 2px;
+  padding: 5px;
+   margin-top: 20px;
+   margin-right: 5px;
+}
+.home2{
+  
+}
+.home2 .home2f{
+  float: right;
+  width: 50%;
+  margin: 60px 40px 60px 10px;
+}
+.home2 .clearh2{
+  clear: both
+
+}
+.home2 img{
+  width: 30%;
+  float: left;
+  margin: 40px 20px 40px 100px;
+
+}
+.home2 .home2f p{
+  color: burlywood;
+}
+.home2 .home2f ul{
+  color: burlywood;
+}
+.home2 .home2f li {
+  margin-bottom: 20px;
+}
+.home3 .home3f {
+  float: left;
+  width: 50%;
+  margin: 60px 10px 60px 100px;
+}
+.home3 img {
+  width: 30%;
+  float: right;
+  margin: 40px 150px 40px 20px;
+}
+.home3 .clearh3{
+  clear: both;
+}
+.home3{
+  background-color: rgb(243, 240, 240);
+}
+.home3 p{
+  color: burlywood;
+  margin-top: 20px;
+}
+.home4{
+  margin-bottom: 100px;
+}
+.home4f {
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+.home4f p{
+  margin-top: 30px;
+
+
+}
+.home4 .F4{
+  text-align: center;
+
+}
+.home4 img{
+  width: 100%;
+}
+.home4 .F41{
+  float: left;
+  width: 25%;
+  margin-left: 150px;
+}
+.home4 .F42{
+  float: right;
+  width: 25%;
+  margin-right: 100px;
+}
+.home4 .F43{
+  float: right;
+  width: 25%;
+  margin-right: 50px;
+}
+.clearh4{
+  clear: both;
+}
+.home4 p{
+  color: burlywood;
+  margin-top: 20px;
+}
+.home5{
+  background-color: rgb(243, 240, 240);
+  
+
+}
+.home5 .h5l{
+  float: left;
+  width: 30%;
+  margin: 70px;
+  margin-left: 150px;
+}
+.home5 .h5l p{
+  color: burlywood;
+  margin-top: 20px;
+}
+.home5 .h5l ul{
+  color: burlywood;
+  margin-top: 10px;
+}
+.home5 .h5l li{
+  margin-bottom: 20px;
+}
+.home5 .iframe {
+  float: right;
+  margin: 70px;
+  margin-right: 150px;
+}
+.home5 .clear5 {
+  clear: both;
+}
+.home6{
+  background-color:#403d38;
+ 
+}
+.home6 h2{
+  color: aliceblue;
+  margin-bottom: 50px;
+
+}
+.home6 .FL6 {
+  float: left;
+  width: 20%;
+   margin-top: 30px;
+  margin-bottom: 30px;
+  margin-left: 100px;
+  color: #969696;
+}
+.home6 .FL6R3 {
+  float: right;
+  width: 20%;
+   margin-top: 30px;
+  margin-bottom: 30px;
+  margin-right: 100px;
+    color: #969696;
+}
+
+.home6 .FL6R2 {
+  float: right;
+  width: 20%;
+   margin-top: 30px;
+  margin-bottom: 30px;
+    color: #969696;
+}
+.home6 .FL6R1 {
+  float: right;
+  width: 20%;
+   margin-top: 30px;
+  margin-bottom: 30px;
+    color: #969696;
+}
+.home6 li{
+  margin-bottom: 15px;
+}
+.home6 p{
+    margin-bottom: 15px;
+}
+.clear6 {
+  clear: both;
+}
